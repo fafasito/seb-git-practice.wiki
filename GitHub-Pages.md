@@ -1,0 +1,1 @@
+через ветку main/docs или Github Acions
